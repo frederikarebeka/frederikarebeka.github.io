@@ -1,0 +1,1869 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rebeka Frederika S. — IT Administrator &amp; UI/UX Designer</title>
+  <meta name="description" content="Portofolio resmi Rebeka Frederika S. (S.Tr.T.) — IT Administrator, IT Mining Workflow &amp; UI/UX Designer. Bringing clarity to systems, data, and digital products." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Instrument Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind Design Tokens: Editorial Rose-Blush, Baby Pink & Butter Yellow -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+          },
+          colors: {
+            canvas: '#FFFDF7',
+            ink: {
+              900: '#2A1822',
+              700: '#543A48',
+              500: '#7D6372',
+              300: '#C4B1BC',
+            },
+            berry: {
+              900: '#4A1830',
+              800: '#642041',
+              700: '#8F2D59',
+              600: '#B53B6D',
+              500: '#C94B7D',
+              400: '#DA6293',
+            },
+            blush: {
+              50: '#FFF5F8',
+              100: '#FCE7F0',
+              200: '#F9CEE0',
+              300: '#F4A9C7',
+              400: '#E87EA8',
+              500: '#D45788',
+              600: '#B53D6C',
+            },
+            butter: {
+              50: '#FFFCF0',
+              100: '#FEF5D4',
+              200: '#FCE8A6',
+              300: '#F9DB74',
+              400: '#EEC340',
+              600: '#946809',
+            },
+          },
+          boxShadow: {
+            soft: '0 14px 40px -12px rgba(181, 59, 109, 0.14), 0 4px 16px -4px rgba(42, 24, 34, 0.05)',
+            card: '0 8px 30px -8px rgba(42, 24, 34, 0.06)',
+            glow: '0 14px 34px -8px rgba(249, 219, 116, 0.55)',
+            portrait: '0 30px 60px -15px rgba(74, 24, 48, 0.45)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base Typography & Smooth Rendering */
+    body {
+      background-color: #FFFDF7;
+      color: #2A1822;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* Editorial Vertical Striped Hero Backdrop (Inspired by Matcha Reference in Baby Pink / Rose Palette) */
+    .hero-stripes {
+      background-color: #C7497B;
+      background-image: repeating-linear-gradient(
+        90deg,
+        #C94C7E 0px,
+        #C94C7E 68px,
+        #BA3E70 68px,
+        #BA3E70 136px
+      );
+      position: relative;
+    }
+
+    @media (max-width: 640px) {
+      .hero-stripes {
+        background-image: repeating-linear-gradient(
+          90deg,
+          #C94C7E 0px,
+          #C94C7E 42px,
+          #BA3E70 42px,
+          #BA3E70 84px
+        );
+      }
+    }
+
+    /* Interactive Cursor Spotlight Over Hero Stripes */
+    .hero-spotlight {
+      background: radial-gradient(
+        600px circle at var(--mouse-x, 50%) var(--mouse-y, 45%),
+        rgba(252, 232, 166, 0.22),
+        rgba(249, 206, 224, 0.08) 40%,
+        transparent 72%
+      );
+      transition: background 0.15s ease-out;
+    }
+
+    /* Subtle Architectural Graph-Paper Grid for Light Sections (Editorial Soft Look) */
+    .editorial-grid {
+      background-color: #FFFDF7;
+      background-image:
+        linear-gradient(to right, rgba(212, 87, 136, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212, 87, 136, 0.055) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+
+    /* Signature Scalloped Cloud-Wave Divider Between Hero & Light Canvas */
+    .scallop-divider {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      height: 44px;
+      background-image: radial-gradient(circle at 44px 44px, #FFFDF7 44px, transparent 45px);
+      background-size: 88px 44px;
+      background-repeat: repeat-x;
+      pointer-events: none;
+      z-index: 25;
+    }
+
+    @media (max-width: 640px) {
+      .scallop-divider {
+        height: 28px;
+        background-image: radial-gradient(circle at 28px 28px, #FFFDF7 28px, transparent 29px);
+        background-size: 56px 28px;
+      }
+    }
+
+    /* 3D Perspective Stage & Interactive Floating Layers */
+    .stage-3d {
+      perspective: 1200px;
+    }
+
+    .scene-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .layer-back {
+      transform: translateZ(-28px);
+    }
+
+    .layer-mid {
+      transform: translateZ(18px);
+    }
+
+    .layer-front {
+      transform: translateZ(46px);
+    }
+
+    .layer-badge {
+      transform: translateZ(64px);
+    }
+
+    /* Gentle Idle Floating Keyframes (Outside Face Area for Clean 3D Depth) */
+    @keyframes floatChip {
+      0%, 100% { transform: translateY(0px) translateZ(46px); }
+      50% { transform: translateY(-6px) translateZ(46px); }
+    }
+
+    @keyframes floatBadge {
+      0%, 100% { transform: translateY(0px) translateZ(64px); }
+      50% { transform: translateY(-7px) translateZ(64px); }
+    }
+
+    .animate-float-chip {
+      animation: floatChip 5s ease-in-out infinite;
+    }
+
+    .animate-float-badge {
+      animation: floatBadge 4.6s ease-in-out infinite;
+    }
+
+    /* Adaptive Navbar States (Transparent Over Striped Hero -> Frosted Cream on Scroll) */
+    .nav-on-hero {
+      background: rgba(186, 62, 112, 0.35);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 253, 247, 0.18);
+    }
+
+    .nav-scrolled {
+      background: rgba(255, 253, 247, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(249, 206, 224, 0.8);
+      box-shadow: 0 8px 28px -12px rgba(42, 24, 34, 0.08);
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFFDF7;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #E87EA8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #B53B6D;
+    }
+  </style>
+</head>
+<body class="editorial-grid font-sans selection:bg-butter-200 selection:text-berry-900">
+
+  <!-- =========================================================
+       ADAPTIVE NAVIGATION BAR
+  ========================================================== -->
+  <header id="mainHeader" class="fixed top-0 inset-x-0 z-40 nav-on-hero transition-all duration-300">
+    <nav class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between" aria-label="Primary Navigation">
+      <!-- Brand Monogram -->
+      <a href="#home" class="group flex items-center gap-3 focus:outline-none">
+        <div id="navMonogram" class="w-10 h-10 rounded-2xl bg-butter-200 border border-white/60 shadow-sm flex items-center justify-center font-serif text-xl italic text-berry-900 group-hover:scale-105 transition-transform">
+          R
+        </div>
+        <div class="leading-tight">
+          <span id="navBrandTitle" class="block text-sm font-semibold tracking-tight text-white transition-colors">Rebeka Frederika</span>
+          <span id="navBrandSub" class="block text-[11px] text-blush-100 font-medium transition-colors">IT Admin &amp; UI/UX</span>
+        </div>
+      </a>
+
+      <!-- Desktop Menu Pill -->
+      <div id="navPill" class="hidden md:flex items-center gap-1 bg-white/15 border border-white/25 rounded-full p-1.5 backdrop-blur-md transition-all">
+        <a href="#about" class="nav-link px-4 py-1.5 text-sm font-medium text-white hover:text-butter-200 rounded-full transition-colors">About</a>
+        <a href="#experience" class="nav-link px-4 py-1.5 text-sm font-medium text-white hover:text-butter-200 rounded-full transition-colors">Experience</a>
+        <a href="#projects" class="nav-link px-4 py-1.5 text-sm font-medium text-white hover:text-butter-200 rounded-full transition-colors">Projects</a>
+        <a href="#skills" class="nav-link px-4 py-1.5 text-sm font-medium text-white hover:text-butter-200 rounded-full transition-colors">Skills</a>
+        <a href="#contact" class="nav-link px-4 py-1.5 text-sm font-medium text-white hover:text-butter-200 rounded-full transition-colors">Contact</a>
+      </div>
+
+      <!-- Desktop CTA -->
+      <div class="hidden md:flex items-center gap-3">
+        <a id="navCta" href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold bg-butter-200 text-berry-900 hover:bg-butter-300 transition-all shadow-sm hover:-translate-y-0.5">
+          <span>Let's Connect</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden w-10 h-10 rounded-xl bg-white/20 border border-white/30 flex items-center justify-center text-white backdrop-blur-md transition-colors">
+        <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-canvas/95 backdrop-blur-xl border-b border-blush-100 px-6 pb-6 pt-3 shadow-lg">
+      <div class="flex flex-col gap-1.5">
+        <a href="#about" class="mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-ink-700 hover:bg-blush-50 hover:text-blush-600">About Me</a>
+        <a href="#experience" class="mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-ink-700 hover:bg-blush-50 hover:text-blush-600">Experience</a>
+        <a href="#projects" class="mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-ink-700 hover:bg-blush-50 hover:text-blush-600">Projects &amp; Portfolio</a>
+        <a href="#skills" class="mobile-link px-4 py-2.5 rounded-xl text-sm font-medium text-ink-700 hover:bg-blush-50 hover:text-blush-600">My Skills</a>
+        <a href="#contact" class="mobile-link mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-center bg-berry-900 text-butter-200 hover:bg-berry-700">Let's Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION (Editorial Striped Backdrop + Clean 3D Portrait)
+    ========================================================== -->
+    <section id="home" class="hero-stripes relative pt-28 pb-24 sm:pt-36 sm:pb-28 px-5 sm:px-8 overflow-hidden">
+      <!-- Interactive Mouse-Following Butter Glow Overlay -->
+      <div id="heroSpotlight" class="hero-spotlight absolute inset-0 pointer-events-none z-0"></div>
+
+      <!-- Subtle Decorative Pastel Dots -->
+      <div class="absolute top-28 left-8 w-2.5 h-2.5 rounded-full bg-butter-200/70 blur-[1px] pointer-events-none animate-pulse"></div>
+      <div class="absolute bottom-24 right-12 w-3.5 h-3.5 rounded-full bg-blush-200/60 blur-[1px] pointer-events-none animate-pulse"></div>
+
+      <div class="relative z-10 max-w-6xl mx-auto">
+        <!-- Balanced 12-Column Editorial Split (Left Tagline Focus | Right Unobstructed 3D Portrait) -->
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- LEFT COLUMN: Tagline Hero Centerpiece & CTAs -->
+          <div class="lg:col-span-7 text-center lg:text-left space-y-6 order-2 lg:order-1">
+            <!-- Availability Pill -->
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-berry-900/35 border border-white/25 backdrop-blur-md text-white shadow-sm">
+              <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-butter-300 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-butter-300"></span>
+              </span>
+              <span class="text-xs sm:text-sm font-medium tracking-wide">
+                Makassar, Indonesia &bull; Open to IT Operations &amp; UI/UX Roles
+              </span>
+            </div>
+
+            <!-- Eyebrow Name & Main Tagline -->
+            <div class="space-y-3">
+              <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.22em] text-butter-200">
+                Rebeka Frederika S., S.Tr.T.
+              </p>
+              <h1 class="text-4xl sm:text-5xl lg:text-[3.7rem] font-semibold tracking-tight text-white leading-[1.08] drop-shadow-[0_6px_22px_rgba(74,24,48,0.22)]">
+                Bringing clarity to
+                <span class="font-serif italic font-normal text-butter-200 text-[1.15em]">systems</span>,
+                <span class="relative inline-block">
+                  <span class="relative z-10">data</span>
+                  <span class="absolute left-0 bottom-1.5 w-full h-3 bg-butter-300/35 -z-0 rounded-md"></span>
+                </span>,
+                and digital products.
+              </h1>
+            </div>
+
+            <!-- Concise Value Proposition -->
+            <p class="text-sm sm:text-base lg:text-lg text-blush-50/90 leading-relaxed max-w-xl mx-auto lg:mx-0">
+              IT Administrator &amp; Operational Specialist berpengalaman di lingkungan korporasi (Head Office &amp; Site) dengan latar belakang <strong class="font-semibold text-white">Teknik Multimedia &amp; Jaringan</strong>. Menyatukan ketertiban SOP, IT Mining Workflow, manajemen aset, serta desain antarmuka UI/UX yang intuitif.
+            </p>
+
+            <!-- Primary & Secondary CTA Buttons -->
+            <div class="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
+              <a href="#projects" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full text-sm font-bold bg-butter-300 text-berry-900 hover:bg-butter-200 shadow-glow transition-all hover:-translate-y-0.5">
+                <span>Explore Projects &amp; Docs</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold bg-white/15 text-white border border-white/35 backdrop-blur-md hover:bg-white/25 transition-all hover:-translate-y-0.5">
+                <span>Contact Me</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </a>
+            </div>
+
+            <!-- Subtle Current Role Line -->
+            <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-x-5 gap-y-2 text-xs text-blush-100/90">
+              <span class="inline-flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-butter-300"></span>
+                <span>IT Administrator at <strong class="text-white font-semibold">PT Gunung Samudera Internasional</strong></span>
+              </span>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: Clean 3D Half-Body Portrait Stage (Face Completely Clear!) -->
+          <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col items-center justify-center relative">
+            <div id="heroStage3d" class="stage-3d relative py-4 px-4 sm:px-8">
+              <div id="portrait3dScene" class="scene-3d relative w-[255px] sm:w-[295px] h-[340px] sm:h-[395px] flex items-center justify-center">
+
+                <!-- LAYER 1 (BACK 3D): Soft Glow & Offset Butter-Yellow Architectural Frame BEHIND Portrait -->
+                <div class="layer-back pointer-events-none absolute -inset-3 rounded-t-[155px] rounded-b-[2.6rem] bg-gradient-to-tr from-butter-200/35 via-blush-200/20 to-white/15 blur-xl"></div>
+                <div class="layer-back pointer-events-none absolute -top-3.5 -right-3.5 w-full h-full rounded-t-[150px] rounded-b-[2.35rem] border-[4px] border-butter-300/95 bg-butter-200/10 shadow-glow"></div>
+
+                <!-- LAYER 2 (MIDDLE 3D): Crystal-Clear Half-Body Portrait Frame (Waist-Up, Zero Obstruction) -->
+                <div class="layer-mid relative w-full h-full rounded-t-[150px] rounded-b-[2.25rem] overflow-hidden border-[6px] border-[#FFFDF7] bg-gradient-to-b from-blush-100 via-blush-50 to-butter-100 shadow-portrait group">
+
+                  <!--
+                    Half-Body Portrait Image:
+                    Framed neatly from head to waist (baby-pink top visible, legs cropped out cleanly).
+                    No overlay or blur touches the face!
+                  -->
+                  <img
+                    id="heroPortraitImg"
+                    src="WhatsApp Image 2026-12-03 at 21.24.48.jpeg"
+                    alt="Rebeka Frederika S. — Half-Body Portrait"
+                    class="w-full h-full object-cover transition-transform duration-300 select-none"
+                    style="object-position: 53% 49%; transform: scale(1.88); transform-origin: 53% 50%;"
+                  />
+
+                  <!-- Graceful Fallback if Local Photo Isn't Loaded Yet in Preview Sandbox -->
+                  <div id="heroPortraitFallback" class="hidden absolute inset-0 flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-blush-50 via-white to-butter-100/90">
+                    <div class="w-20 h-20 rounded-full bg-gradient-to-br from-blush-200 to-butter-200 border-4 border-white shadow-soft flex items-center justify-center mb-3">
+                      <span class="font-serif italic text-3xl text-berry-900">RF</span>
+                    </div>
+                    <p class="text-sm font-bold text-berry-900">Foto Half-Body 3D</p>
+                    <p class="text-[11px] text-ink-500 mt-1 leading-relaxed">
+                      Klik tombol di bawah untuk memasang foto kamu (otomatis ter-crop setengah badan).
+                    </p>
+                    <button type="button" id="fallbackUploadTrigger" class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-bold bg-berry-900 text-butter-200 hover:bg-berry-700 shadow-sm transition-all">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                      <span>Pasang Foto Kamu</span>
+                    </button>
+                  </div>
+
+                  <!-- Subtle Bottom Shadow for Depth -->
+                  <div class="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-berry-900/30 to-transparent"></div>
+
+                  <!-- Discreet Bottom-Right Controls for Uploading / Fine-Tuning Crop (Never Over Face) -->
+                  <div class="absolute bottom-3 right-3 z-20 flex items-center gap-1.5 opacity-95 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-200">
+                    <button id="openPortraitUploadBtn" type="button" title="Upload / Ganti Foto Half-Body" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-[11px] font-semibold bg-berry-900/85 hover:bg-berry-900 text-butter-200 backdrop-blur-md shadow-sm transition-colors">
+                      <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                      <span>Foto</span>
+                    </button>
+                    <button id="toggleCropPanelBtn" type="button" title="Atur Posisi &amp; Zoom Setengah Badan" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-semibold bg-white/95 hover:bg-white text-berry-900 backdrop-blur-md shadow-sm transition-colors">
+                      <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                      <span>Crop</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- LAYER 3 (FRONT 3D CHIP — TOP RIGHT OUTER EDGE): Clean Role Pill -->
+                <div class="layer-front animate-float-chip pointer-events-none absolute -right-3 sm:-right-6 top-8 px-3.5 py-1.5 rounded-full bg-berry-900/90 border border-butter-300/70 backdrop-blur-md shadow-soft flex items-center gap-2 text-white">
+                  <span class="w-2 h-2 rounded-full bg-butter-300"></span>
+                  <span class="text-[11px] font-semibold tracking-wide">IT Ops &amp; UI/UX</span>
+                </div>
+
+                <!-- LAYER 4 (FRONT 3D BADGE — BOTTOM LEFT OUTER EDGE): Language Proficiency -->
+                <div class="layer-badge animate-float-badge pointer-events-none absolute -left-4 sm:-left-9 bottom-7 px-3.5 py-2.5 rounded-2xl bg-[#FFFDF7]/95 border border-butter-300 shadow-soft flex items-center gap-2.5">
+                  <span class="w-9 h-9 rounded-xl bg-butter-200 text-berry-900 flex items-center justify-center font-extrabold text-[11px] tracking-tight shrink-0">
+                    ID/EN
+                  </span>
+                  <div class="leading-tight text-left">
+                    <span class="block text-[10px] font-bold uppercase tracking-wider text-berry-600">Languages</span>
+                    <span class="block text-[11px] font-semibold text-ink-900">Indonesia &amp; English</span>
+                    <span class="block text-[10px] font-medium text-ink-500">Native &bull; Professional</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hidden File Input & Floating Crop Fine-Tuner Popover -->
+            <input type="file" id="heroPhotoInput" accept="image/*" class="hidden" />
+            <div id="cropControlPanel" class="hidden mt-3 z-30 w-[285px] sm:w-[310px] bg-white/95 backdrop-blur-xl border border-blush-200 rounded-2xl p-4 shadow-2xl text-ink-900">
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-xs font-bold text-berry-900">Atur Crop Setengah Badan</span>
+                <button id="closeCropPanelBtn" type="button" class="text-xs font-semibold text-blush-600 hover:underline">Selesai</button>
+              </div>
+              <div class="space-y-2.5 text-[11px]">
+                <label class="block">
+                  <div class="flex justify-between font-medium text-ink-700 mb-1">
+                    <span>Zoom (Fokus Atas)</span>
+                    <span id="zoomValLabel">1.88x</span>
+                  </div>
+                  <input id="cropZoomRange" type="range" min="1" max="2.5" step="0.02" value="1.88" class="w-full accent-blush-500 cursor-pointer" />
+                </label>
+                <label class="block">
+                  <div class="flex justify-between font-medium text-ink-700 mb-1">
+                    <span>Posisi Vertikal (Tanpa Kaki)</span>
+                    <span id="posYValLabel">49%</span>
+                  </div>
+                  <input id="cropPosYRange" type="range" min="15" max="75" step="1" value="49" class="w-full accent-blush-500 cursor-pointer" />
+                </label>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Signature Scalloped Wave Edge (Transitioning Smoothly to Soft Cream Grid Canvas) -->
+      <div class="scallop-divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- =========================================================
+         EDITORIAL FLOATING PILL HIGHLIGHT BAR
+    ========================================================== -->
+    <section class="relative z-20 pt-10 pb-8 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto">
+        <div class="reveal bg-berry-900 text-white rounded-[2.25rem] md:rounded-full px-7 py-8 sm:px-12 sm:py-9 shadow-soft border border-berry-700/60">
+          <div class="grid md:grid-cols-3 gap-7 md:gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-white/15">
+            <!-- Pillar 1 -->
+            <div class="flex flex-col items-center px-2 pt-1 md:pt-0">
+              <div class="w-10 h-10 rounded-2xl bg-butter-300/15 border border-butter-300/35 text-butter-200 flex items-center justify-center mb-3">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              </div>
+              <h3 class="text-sm sm:text-base font-semibold text-butter-200">8+ SOP &amp; IT Governance</h3>
+              <p class="text-xs text-blush-100/85 mt-1.5 leading-relaxed max-w-[230px]">
+                Tata kelola dokumen teknis, UAT handover, aset IT, serta monitoring OPEX/CAPEX &amp; SLA vendor.
+              </p>
+            </div>
+
+            <!-- Pillar 2 -->
+            <div class="flex flex-col items-center px-2 pt-6 md:pt-0">
+              <div class="w-10 h-10 rounded-2xl bg-butter-300/15 border border-butter-300/35 text-butter-200 flex items-center justify-center mb-3">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+              </div>
+              <h3 class="text-sm sm:text-base font-semibold text-butter-200">IT Mining Workflow</h3>
+              <p class="text-xs text-blush-100/85 mt-1.5 leading-relaxed max-w-[230px]">
+                Sinkronisasi operasional Head Office &amp; Site, pelaporan IBPR/TSP, dan digitalisasi dokumen 2026.
+              </p>
+            </div>
+
+            <!-- Pillar 3 -->
+            <div class="flex flex-col items-center px-2 pt-6 md:pt-0">
+              <div class="w-10 h-10 rounded-2xl bg-butter-300/15 border border-butter-300/35 text-butter-200 flex items-center justify-center mb-3">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+              </div>
+              <h3 class="text-sm sm:text-base font-semibold text-butter-200">Human-Centered UI/UX</h3>
+              <p class="text-xs text-blush-100/85 mt-1.5 leading-relaxed max-w-[230px]">
+                Evaluasi Superapps UI/UX, desain Figma &amp; Front-End Web berbekal 3x Hibah Nasional Ristek.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION (Profile, Education, Achievements, Org)
+    ========================================================== -->
+    <section id="about" class="py-16 sm:py-24 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto">
+        <!-- Section Header -->
+        <div class="reveal text-center sm:text-left max-w-2xl mb-12">
+          <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-blush-100 text-berry-600 mb-3">About Me</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-[2.6rem] font-semibold tracking-tight text-ink-900 leading-tight">
+            Menjembatani ketertiban <span class="font-serif italic font-normal text-berry-600">administrasi teknis</span> &amp; produk digital.
+          </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8">
+          <!-- Bio & Education Column -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="bg-white/95 rounded-[2rem] p-7 sm:p-8 border border-blush-200/70 shadow-card space-y-4">
+              <p class="text-ink-700 leading-relaxed">
+                Saya adalah seorang <strong class="text-ink-900">IT Operasional &amp; Administrator</strong> yang berpengalaman mengelola keteraturan dokumen teknis, tata kelola SOP, pencatatan inventaris kantor maupun site pertambangan, hingga evaluasi UI/UX produk digital internal perusahaan.
+              </p>
+              <p class="text-ink-500 leading-relaxed">
+                Berbekal gelar <strong class="text-ink-700">Sarjana Terapan Teknik (S.Tr.T.)</strong> Jurusan Teknik Elektro, Program Studi Teknik Multimedia dan Jaringan dari Politeknik Negeri Ujung Pandang, saya terbiasa terlibat langsung dalam administrasi <em>User Acceptance Test (UAT)</em>, notulen rapat manajemen, koordinasi vendor, pengelolaan anggaran OPEX/CAPEX, hingga penyusunan dokumen kepatuhan operasional site bersama pimpinan departemen.
+              </p>
+              <div class="pt-3 flex flex-wrap gap-3">
+                <div class="flex items-center gap-2 text-xs font-semibold text-berry-900 bg-butter-100 border border-butter-300/70 px-4 py-2 rounded-full">
+                  <svg class="w-4 h-4 text-butter-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  Teliti &amp; Detail-Oriented
+                </div>
+                <div class="flex items-center gap-2 text-xs font-semibold text-berry-900 bg-blush-100 border border-blush-200 px-4 py-2 rounded-full">
+                  <svg class="w-4 h-4 text-berry-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                  Adaptif Lintas Divisi (HO &amp; Site)
+                </div>
+              </div>
+            </div>
+
+            <!-- Education Card -->
+            <div class="bg-gradient-to-br from-blush-50 via-white to-butter-100/70 rounded-[2rem] p-7 border border-blush-200/70 shadow-card">
+              <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-berry-600">Pendidikan</span>
+                  <h3 class="text-lg font-semibold text-ink-900 mt-0.5">Politeknik Negeri Ujung Pandang (PNUP)</h3>
+                  <p class="text-sm text-ink-700">D4 Teknik Elektro — Teknik Multimedia &amp; Jaringan (S.Tr.T.)</p>
+                </div>
+                <span class="px-3.5 py-1 rounded-full text-xs font-semibold bg-white border border-butter-300 text-butter-600 shadow-sm">Sep 2018 – Sep 2022</span>
+              </div>
+              <div class="mt-4 pt-4 border-t border-blush-200/60 space-y-2 text-sm text-ink-700">
+                <p><strong class="text-ink-900">Prestasi Akademik:</strong> IPK <span class="font-bold text-berry-600">3.71 / 4.00</span> — Lulusan Terbaik Jurusan Teknik Elektro (Prodi TMJ).</p>
+                <p><strong class="text-ink-900">Keahlian Bahasa:</strong> Bahasa Indonesia (Native) &amp; Bahasa Inggris (Professional Working Proficiency).</p>
+                <p><strong class="text-ink-900">Proyek Akhir:</strong> <em>Rancang Bangun Aplikasi Edukasi dan Pendamping Penyintas Kekerasan Seksual Berbasis Android.</em></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievements & Organizations Column -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <!-- Achievements Card -->
+            <div class="bg-white/95 rounded-[2rem] p-7 border border-butter-300/60 shadow-card">
+              <div class="flex items-center gap-2.5 mb-5">
+                <div class="w-10 h-10 rounded-2xl bg-butter-200/70 flex items-center justify-center text-berry-900">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                </div>
+                <h3 class="text-lg font-semibold text-ink-900">Penghargaan &amp; Prestasi</h3>
+              </div>
+              <ul class="space-y-3.5 text-sm text-ink-700">
+                <li class="flex gap-3">
+                  <span class="mt-1.5 w-2 h-2 rounded-full bg-berry-500 shrink-0"></span>
+                  <span><strong class="text-ink-900">2022 — Lulusan Terbaik Jurusan</strong> Prodi Teknik Multimedia &amp; Jaringan PNUP (IPK 3.71).</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1.5 w-2 h-2 rounded-full bg-butter-400 shrink-0"></span>
+                  <span><strong class="text-ink-900">2022 — Finalis Nasional KMIPN IV</strong> Politeknik Negeri Batam (Top 44 dari 100+ tim).</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1.5 w-2 h-2 rounded-full bg-berry-500 shrink-0"></span>
+                  <span><strong class="text-ink-900">2022 — Hibah Nasional PKM-PI &amp; PKM-KC</strong> Kemendikbud Ristek (Top 23 dari 1000+ tim).</span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1.5 w-2 h-2 rounded-full bg-butter-400 shrink-0"></span>
+                  <span><strong class="text-ink-900">2021 — Hibah Wirausaha Nasional (PWMV)</strong> Kemendikbud Ristek.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Organization Highlights Card -->
+            <div class="bg-white/95 rounded-[2rem] p-7 border border-blush-200/70 shadow-card">
+              <div class="flex items-center gap-2.5 mb-4">
+                <div class="w-10 h-10 rounded-2xl bg-blush-100 flex items-center justify-center text-berry-600">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <h3 class="text-lg font-semibold text-ink-900">Pengalaman Organisasi</h3>
+              </div>
+              <div class="space-y-4 text-sm">
+                <div class="pb-3 border-b border-blush-100">
+                  <p class="font-semibold text-ink-900">Animvision PNUP</p>
+                  <p class="text-xs text-berry-600 font-semibold">Koordinator Divisi Sosial &amp; Ekonomi &bull; Nov 2021 – Sep 2022</p>
+                  <p class="text-ink-500 mt-1 text-xs leading-relaxed">Mengelola kas komunitas transparan, target penjualan merchandise, rekonsiliasi iuran anggota, serta dana tanggap darurat sosial.</p>
+                </div>
+                <div>
+                  <p class="font-semibold text-ink-900">PKKPN-UP Makassar</p>
+                  <p class="text-xs text-butter-600 font-semibold">Dept. Informasi &amp; Komunikasi &bull; Apr 2021 – Mar 2022</p>
+                  <p class="text-ink-500 mt-1 text-xs leading-relaxed">Memimpin editorial majalah digital <em>SolaGratia E-Magazine</em>, konten YouTube bulanan, dan pemeliharaan basis data 300+ anggota &amp; alumni.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         WORK EXPERIENCE TIMELINE
+    ========================================================== -->
+    <section id="experience" class="py-20 sm:py-24 px-5 sm:px-8 bg-blush-50/55 border-y border-blush-200/60">
+      <div class="max-w-6xl mx-auto">
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-4 mb-14">
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-butter-200/80 text-berry-900 mb-3">Career Journey</span>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-900">
+              Pengalaman <span class="font-serif italic font-normal text-berry-600">Profesional</span>
+            </h2>
+          </div>
+          <p class="text-sm text-ink-500 max-w-md">
+            Rekam jejak nyata dalam administrasi IT korporasi, pengadaan, alur kerja IT pertambangan, manajemen keuangan, desain UI/UX, dan front-end web.
+          </p>
+        </div>
+
+        <!-- Experience Cards List -->
+        <div class="space-y-6">
+          <!-- Experience 1: PT Gunung Samudera Internasional -->
+          <article class="reveal bg-white rounded-[2rem] p-6 sm:p-8 border border-blush-200 shadow-soft relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-2 h-full bg-gradient-to-b from-berry-500 via-blush-300 to-butter-300"></div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 pl-3">
+              <div>
+                <div class="inline-flex items-center gap-2 mb-1">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-berry-900 text-butter-200">Current Role</span>
+                  <span class="text-xs text-ink-500 font-medium">Makassar, Indonesia (HO &amp; Site)</span>
+                </div>
+                <h3 class="text-xl font-semibold text-ink-900">IT Administrator</h3>
+                <p class="text-sm font-semibold text-berry-600">PT Gunung Samudera Internasional</p>
+              </div>
+              <span class="self-start sm:self-center px-4 py-1.5 rounded-full text-xs font-bold bg-butter-100 text-berry-900 border border-butter-300">
+                Jun 2025 – Sekarang
+              </span>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4 pl-3 text-sm text-ink-700 leading-relaxed">
+              <ul class="space-y-2.5">
+                <li class="flex gap-2.5">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-berry-500 shrink-0"></span>
+                  <span>Merumuskan &amp; menerbitkan <strong>8 SOP dan Job Description</strong> Departemen IT Head Office &amp; Site bersama Manager IT.</span>
+                </li>
+                <li class="flex gap-2.5">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-berry-500 shrink-0"></span>
+                  <span>Menyusun skenario &amp; berita acara <strong>User Acceptance Test (UAT)</strong>, Minutes of Meeting, Monthly Report, hingga dokumen handover Super Apps, Website, dan Odoo.</span>
+                </li>
+                <li class="flex gap-2.5">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-berry-500 shrink-0"></span>
+                  <span>Memformulasikan &amp; memonitor <strong>anggaran OPEX/CAPEX</strong> terhadap RAB Triwulan/Tahunan serta anggaran AI subscription tiap divisi.</span>
+                </li>
+                <li class="flex gap-2.5">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-berry-500 shrink-0"></span>
+                  <span>Mengelola siklus <strong>Procurement</strong> perangkat keras/lunak, negosiasi <strong>SLA vendor</strong>, dan administrasi siklus hidup aset IT untuk kesiapan audit.</span>
+                </li>
+              </ul>
+              <ul class="space-y-2.5">
+                <li class="flex gap-2.5">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-butter-400 shrink-0"></span>
+                  <span>Menyusun dokumen <strong>IBPR</strong> operasional Site dan laporan <strong>Tujuan, Sasaran, &amp; Program (TSP)</strong> operasional IT pertambangan untuk jajaran manajemen.</span>
+                </li>
+                <li class="flex gap-2.5">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-butter-400 shrink-0"></span>
+                  <span>Berkolaborasi dengan tim development menyusun <strong>codebase documentation</strong>, arsitektur sistem, dan developer guidelines website resmi GSI.</span>
+                </li>
+                <li class="flex gap-2.5">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-butter-400 shrink-0"></span>
+                  <span>Berperan aktif dalam <strong>Program Digitalisasi Dokumen Operasional</strong> perusahaan (target rampung Desember 2026) bersama HSEQ &amp; Manajemen HO–Site.</span>
+                </li>
+                <li class="flex gap-2.5">
+                  <span class="mt-2 w-1.5 h-1.5 rounded-full bg-butter-400 shrink-0"></span>
+                  <span>Mengevaluasi dan merevisi <strong>desain UI/UX Superapps perusahaan</strong> guna mengoptimalkan tata letak visual, navigasi, dan adopsi pengguna.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Experience 2: Kantor Sinode GTTK -->
+          <article class="reveal bg-white rounded-[2rem] p-6 sm:p-8 border border-blush-200/70 shadow-card hover:border-blush-300 transition-colors">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+              <div>
+                <h3 class="text-lg sm:text-xl font-semibold text-ink-900">Staf Administrasi</h3>
+                <p class="text-sm font-semibold text-berry-600">Kantor Sinode GTTK Wilayah Sulawesi-Maluku</p>
+              </div>
+              <span class="self-start sm:self-center px-4 py-1.5 rounded-full text-xs font-semibold bg-blush-50 text-ink-700 border border-blush-200">
+                Mar 2024 – May 2025
+              </span>
+            </div>
+            <ul class="grid md:grid-cols-2 gap-x-6 gap-y-2 text-sm text-ink-700 leading-relaxed">
+              <li class="flex gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-berry-400 shrink-0"></span><span>Menyusun dan mengelola database anggota jemaat serta surat-menyurat sesuai SOP pusat.</span></li>
+              <li class="flex gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-berry-400 shrink-0"></span><span>Menyusun laporan anggaran mingguan, bulanan, dan tahunan serta logistik perjalanan pimpinan.</span></li>
+              <li class="flex gap-2.5 md:col-span-2"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-butter-400 shrink-0"></span><span>Mengaudit dan merekonsiliasi laporan keuangan serta arus kas bulanan secara berkala untuk mendukung pengambilan keputusan Ketua Sinode berbasis data.</span></li>
+            </ul>
+          </article>
+
+          <!-- Experience 3 & 4 Grid -->
+          <div class="grid md:grid-cols-2 gap-6">
+            <!-- Psikomorfosa -->
+            <article class="reveal bg-white rounded-[2rem] p-6 sm:p-7 border border-blush-200/70 shadow-card hover:border-blush-300 transition-colors flex flex-col justify-between">
+              <div>
+                <div class="mb-3">
+                  <h3 class="text-lg font-semibold text-ink-900">User Interface Designer (Kontrak)</h3>
+                  <p class="text-sm font-semibold text-berry-600">Lembaga Pelayanan Psikologi Psikomorfosa</p>
+                </div>
+                <span class="inline-block mb-4 px-3.5 py-1 rounded-full text-xs font-semibold bg-butter-100 text-berry-900 border border-butter-200">
+                  Mar 2022 – Sep 2022 &bull; Makassar
+                </span>
+                <ul class="space-y-2 text-sm text-ink-700 leading-relaxed">
+                  <li class="flex gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-berry-500 shrink-0"></span><span>Menganalisis <em>user requirements</em> bersama stakeholders untuk merancang UI aplikasi mobile lembaga.</span></li>
+                  <li class="flex gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-berry-500 shrink-0"></span><span>Menyempurnakan konsistensi visual, estetika, dan prinsip UI/UX modern serta melaporkan progres berkala ke manajemen.</span></li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Telkom Indonesia -->
+            <article class="reveal bg-white rounded-[2rem] p-6 sm:p-7 border border-blush-200/70 shadow-card hover:border-blush-300 transition-colors flex flex-col justify-between">
+              <div>
+                <div class="mb-3">
+                  <h3 class="text-lg font-semibold text-ink-900">Magang Jr. Web Front-End Developer</h3>
+                  <p class="text-sm font-semibold text-berry-600">Telkom Indonesia</p>
+                </div>
+                <span class="inline-block mb-4 px-3.5 py-1 rounded-full text-xs font-semibold bg-blush-100 text-berry-700 border border-blush-200">
+                  Aug 2021 – Oct 2021 &bull; Bandung
+                </span>
+                <ul class="space-y-2 text-sm text-ink-700 leading-relaxed">
+                  <li class="flex gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-butter-400 shrink-0"></span><span>Mengembangkan antarmuka front-end situs web resmi sesuai pedoman teknis dan estetika korporat.</span></li>
+                  <li class="flex gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-butter-400 shrink-0"></span><span>Mengawasi laporan progres tim intern dan mempresentasikan capaian proyek kepada supervisor.</span></li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS & PORTFOLIO SHOWCASE (With Image & PDF Upload!)
+    ========================================================== -->
+    <section id="projects" class="py-20 sm:py-24 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto">
+        <!-- Header & Action Bar -->
+        <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-blush-100 text-berry-600 mb-3">Selected Works &amp; Documents</span>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-900">
+              Our signature <span class="font-serif italic font-normal text-berry-600">projects</span>
+            </h2>
+            <p class="text-sm text-ink-500 mt-2 max-w-xl">
+              Klik tombol <strong>Attach Photo / PDF</strong> pada tiap kartu untuk melampirkan pratinjau dokumen PDF atau gambar langsung, atau tambahkan kartu proyek baru.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <!-- Add Project Button -->
+            <button id="openAddProjectBtn" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-full text-sm font-semibold bg-berry-900 text-butter-200 hover:bg-berry-700 transition-all shadow-sm hover:-translate-y-0.5">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+              <span>Add Project (Photo / PDF)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="reveal flex flex-wrap gap-2 mb-8" id="projectFilters" role="tablist" aria-label="Filter Projects">
+          <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-berry-900 text-butter-200 shadow-sm transition-all">All Works</button>
+          <button type="button" data-filter="governance" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-blush-200 text-ink-700 hover:bg-blush-50 transition-all">IT Governance &amp; Ops</button>
+          <button type="button" data-filter="uiux" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-blush-200 text-ink-700 hover:bg-blush-50 transition-all">UI/UX &amp; Digital</button>
+          <button type="button" data-filter="academic" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border border-blush-200 text-ink-700 hover:bg-blush-50 transition-all">Academic &amp; Editorial</button>
+        </div>
+
+        <!-- Dynamic Project Cards Grid -->
+        <div id="projectsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Cards rendered via JavaScript -->
+        </div>
+
+        <!-- Hidden Shared File Input for Updating Individual Cards -->
+        <input type="file" id="cardFileInput" accept="image/*,application/pdf" class="hidden" />
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MY SKILLS (Categorized Soft Pastel Badges)
+    ========================================================== -->
+    <section id="skills" class="py-20 sm:py-24 px-5 sm:px-8 bg-blush-50/55 border-y border-blush-200/60">
+      <div class="max-w-6xl mx-auto">
+        <div class="reveal text-center max-w-2xl mx-auto mb-14">
+          <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-butter-200/80 text-berry-900 mb-3">Capabilities &amp; Toolkit</span>
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-900">
+            My <span class="font-serif italic font-normal text-berry-600">Skills</span> &amp; Tools
+          </h2>
+          <p class="text-sm sm:text-base text-ink-500 mt-3">
+            Kombinasi keahlian tata kelola IT korporasi, IT Mining Workflow, perancangan sistem UI/UX, perangkat produktivitas berbasis AI, dan koordinasi lintas tim.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Category 1: IT Governance & Ops -->
+          <div class="reveal bg-white rounded-[2rem] p-7 border border-blush-200/70 shadow-card">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-2xl bg-blush-100 flex items-center justify-center text-berry-600">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+              </div>
+              <h3 class="font-semibold text-ink-900">IT Governance &amp; Ops</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blush-50 text-berry-700 border border-blush-200">SOP &amp; Policy Drafting</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blush-50 text-berry-700 border border-blush-200">UAT &amp; System Handover</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blush-50 text-berry-700 border border-blush-200">IT Asset Management</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-butter-200/75 text-berry-900 border border-butter-300">IT Mining Workflow</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blush-50 text-berry-700 border border-blush-200">IBPR &amp; TSP Reporting</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blush-50 text-berry-700 border border-blush-200">OPEX / CAPEX &amp; RAB</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blush-50 text-berry-700 border border-blush-200">Procurement &amp; SLA</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blush-50 text-berry-700 border border-blush-200">Technical Documentation</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Hard Skills, Design & AI -->
+          <div class="reveal bg-white rounded-[2rem] p-7 border border-butter-300/60 shadow-card">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-2xl bg-butter-200/80 flex items-center justify-center text-berry-900">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+              </div>
+              <h3 class="font-semibold text-ink-900">Design, Tech &amp; AI</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">Figma (UI/UX Systems)</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">Microsoft Office</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">Adobe Creative Suite</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">Front-End Web (HTML/CSS)</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">Canva</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">CapCut</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">Gemini AI</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">ChatGPT</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">Claude</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-butter-50 text-butter-600 border border-butter-300/80">Antigravity</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Soft Skills & Languages -->
+          <div class="reveal bg-white rounded-[2rem] p-7 border border-blush-200/70 shadow-card">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-blush-200 to-butter-200 flex items-center justify-center text-berry-900">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+              </div>
+              <h3 class="font-semibold text-ink-900">Soft Skills &amp; Bahasa</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-canvas text-ink-700 border border-blush-200">Cross-Department Coordination</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-canvas text-ink-700 border border-butter-300">Detail-Oriented</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-canvas text-ink-700 border border-blush-200">Manajemen Waktu</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-canvas text-ink-700 border border-butter-300">Negosiasi Vendor</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-canvas text-ink-700 border border-blush-200">Integritas &amp; Kerahasiaan Data</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-canvas text-ink-700 border border-butter-300">Komunikasi Efektif</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-canvas text-ink-700 border border-blush-200">Adaptabilitas &amp; Kolaborasi</span>
+            </div>
+            <div class="mt-5 pt-4 border-t border-blush-100 flex flex-wrap gap-2">
+              <span class="px-3 py-1 rounded-lg text-[11px] font-bold bg-blush-100 text-berry-700">Bahasa Indonesia (Native)</span>
+              <span class="px-3 py-1 rounded-lg text-[11px] font-bold bg-butter-200/70 text-berry-900">English (Professional)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION (Minimalist Icon-First Channels)
+    ========================================================== -->
+    <section id="contact" class="py-20 sm:py-28 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto">
+        <div class="reveal relative bg-gradient-to-br from-blush-50 via-white to-butter-100/70 rounded-[2.5rem] p-8 sm:p-12 border border-blush-200 shadow-soft overflow-hidden">
+          <!-- Soft Orbs -->
+          <div class="absolute -top-12 -right-12 w-52 h-52 rounded-full bg-butter-200/60 blur-3xl pointer-events-none"></div>
+          <div class="absolute -bottom-12 -left-12 w-52 h-52 rounded-full bg-blush-200/60 blur-3xl pointer-events-none"></div>
+
+          <div class="relative grid lg:grid-cols-12 gap-10 items-center">
+            <!-- Left Contact Intro & Minimalist Icon Dock -->
+            <div class="lg:col-span-5 space-y-7">
+              <div>
+                <span class="inline-block px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-white border border-blush-200 text-berry-600 mb-3">Get In Touch</span>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-ink-900 leading-tight">
+                  Mari berkolaborasi &amp; <span class="font-serif italic font-normal text-berry-600">berdiskusi</span>.
+                </h2>
+                <p class="text-sm text-ink-500 mt-3 leading-relaxed">
+                  Terbuka untuk peluang profesional di bidang IT Administration (Head Office maupun Site), Project Documentation, serta kolaborasi proyek UI/UX Design.
+                </p>
+              </div>
+
+              <!-- Minimalist Icon Row (Email, Instagram, LinkedIn, Location) -->
+              <div class="space-y-3">
+                <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-ink-500">Connect Directly</p>
+                <div class="flex flex-wrap items-center gap-3.5">
+                  <!-- Email Icon (Click to Copy + Mailto) -->
+                  <button
+                    id="copyEmailBtn"
+                    type="button"
+                    aria-label="Email: frederikarebeka.s@gmail.com (Klik untuk salin)"
+                    class="group relative w-12 h-12 rounded-2xl bg-white border border-blush-200/90 text-berry-600 shadow-sm hover:bg-berry-900 hover:text-butter-200 hover:border-berry-900 hover:-translate-y-1 transition-all duration-200 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-blush-300"
+                  >
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <span class="pointer-events-none absolute -top-10 left-1/2 -translate-x-1/2 whitespace-nowrap px-3 py-1 rounded-full text-[11px] font-semibold bg-berry-900 text-butter-200 shadow-md opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+                      frederikarebeka.s@gmail.com
+                    </span>
+                  </button>
+
+                  <!-- Instagram Icon (@rebekaf___) -->
+                  <a
+                    href="https://instagram.com/rebekaf___"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram @rebekaf___"
+                    class="group relative w-12 h-12 rounded-2xl bg-white border border-butter-300/90 text-berry-900 shadow-sm hover:bg-butter-300 hover:border-butter-400 hover:-translate-y-1 transition-all duration-200 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-butter-300"
+                  >
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm9.65 1.5a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Z"/></svg>
+                    <span class="pointer-events-none absolute -top-10 left-1/2 -translate-x-1/2 whitespace-nowrap px-3 py-1 rounded-full text-[11px] font-semibold bg-berry-900 text-butter-200 shadow-md opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+                      @rebekaf___
+                    </span>
+                  </a>
+
+                  <!-- LinkedIn Icon -->
+                  <a
+                    href="https://linkedin.com/in/rebekafs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn linkedin.com/in/rebekafs"
+                    class="group relative w-12 h-12 rounded-2xl bg-white border border-blush-200/90 text-berry-600 shadow-sm hover:bg-berry-900 hover:text-butter-200 hover:border-berry-900 hover:-translate-y-1 transition-all duration-200 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-blush-300"
+                  >
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                    <span class="pointer-events-none absolute -top-10 left-1/2 -translate-x-1/2 whitespace-nowrap px-3 py-1 rounded-full text-[11px] font-semibold bg-berry-900 text-butter-200 shadow-md opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+                      linkedin.com/in/rebekafs
+                    </span>
+                  </a>
+
+                  <!-- Location Icon -->
+                  <button
+                    id="locationInfoBtn"
+                    type="button"
+                    aria-label="Lokasi: Makassar, Sulawesi Selatan, Indonesia"
+                    class="group relative w-12 h-12 rounded-2xl bg-white border border-butter-300/90 text-butter-600 shadow-sm hover:bg-butter-300 hover:text-berry-900 hover:border-butter-400 hover:-translate-y-1 transition-all duration-200 flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-butter-300"
+                  >
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <span class="pointer-events-none absolute -top-10 left-1/2 -translate-x-1/2 whitespace-nowrap px-3 py-1 rounded-full text-[11px] font-semibold bg-berry-900 text-butter-200 shadow-md opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+                      Makassar, Indonesia
+                    </span>
+                  </button>
+                </div>
+                <p class="text-[11px] text-ink-500">
+                  Klik ikon amplop untuk menyalin email secara instan.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Interactive Message Form -->
+            <div class="lg:col-span-7 bg-white/95 rounded-3xl p-6 sm:p-8 border border-blush-200/70 shadow-card">
+              <h3 class="text-lg font-semibold text-ink-900 mb-1">Kirim Pesan Cepat</h3>
+              <p class="text-xs text-ink-500 mb-6">Isi formulir di bawah ini untuk langsung terhubung melalui email atau diskusi proyek.</p>
+
+              <form id="contactForm" class="space-y-4">
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="senderName" class="block text-xs font-semibold text-ink-700 mb-1.5">Nama Lengkap</label>
+                    <input id="senderName" type="text" required placeholder="Contoh: HRD / Nama Anda" class="w-full px-4 py-2.5 rounded-xl bg-canvas border border-blush-200 text-sm text-ink-900 placeholder:text-ink-300 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:border-berry-400 transition-all" />
+                  </div>
+                  <div>
+                    <label for="senderEmail" class="block text-xs font-semibold text-ink-700 mb-1.5">Email</label>
+                    <input id="senderEmail" type="email" required placeholder="nama@perusahaan.com" class="w-full px-4 py-2.5 rounded-xl bg-canvas border border-blush-200 text-sm text-ink-900 placeholder:text-ink-300 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:border-berry-400 transition-all" />
+                  </div>
+                </div>
+                <div>
+                  <label for="senderSubject" class="block text-xs font-semibold text-ink-700 mb-1.5">Subjek</label>
+                  <input id="senderSubject" type="text" required placeholder="Undangan Wawancara / Kolaborasi Proyek" class="w-full px-4 py-2.5 rounded-xl bg-canvas border border-blush-200 text-sm text-ink-900 placeholder:text-ink-300 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:border-berry-400 transition-all" />
+                </div>
+                <div>
+                  <label for="senderMessage" class="block text-xs font-semibold text-ink-700 mb-1.5">Pesan</label>
+                  <textarea id="senderMessage" rows="4" required placeholder="Tuliskan detail kebutuhan atau informasi yang ingin disampaikan..." class="w-full px-4 py-2.5 rounded-xl bg-canvas border border-blush-200 text-sm text-ink-900 placeholder:text-ink-300 focus:outline-none focus:ring-2 focus:ring-blush-300 focus:border-berry-400 transition-all resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full text-sm font-bold bg-berry-900 text-butter-200 hover:bg-berry-700 shadow-soft transition-all hover:-translate-y-0.5">
+                  <span>Kirim Pesan</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       EDITORIAL STRIPED FOOTER (Echoing Hero Aesthetic)
+  ========================================================== -->
+  <footer class="hero-stripes text-white py-10 px-5 sm:px-8">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blush-100">
+      <div class="flex items-center gap-3">
+        <span class="w-8 h-8 rounded-xl bg-butter-200 text-berry-900 font-serif italic text-lg flex items-center justify-center shrink-0">R</span>
+        <p>&copy; <span id="currentYear">2026</span> Rebeka Frederika S. Bringing clarity to systems, data, and digital products.</p>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://instagram.com/rebekaf___" target="_blank" rel="noopener noreferrer" class="font-semibold text-butter-200 hover:text-white transition-colors">@rebekaf___</a>
+        <a href="#home" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-semibold bg-white/15 border border-white/25 text-white hover:bg-butter-300 hover:text-berry-900 transition-all">
+          <span>Back to Top</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL 1: PROJECT / DOCUMENT PREVIEW (IMAGE & PDF VIEWER)
+  ========================================================== -->
+  <div id="previewModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-berry-900/55 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="previewModalTitle">
+    <div class="bg-canvas w-full max-w-4xl max-h-[90vh] rounded-3xl border border-blush-200 shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-6 py-4 bg-white border-b border-blush-100 flex items-center justify-between gap-4">
+        <div class="min-w-0">
+          <span id="previewModalCategory" class="text-[11px] font-bold uppercase tracking-wider text-berry-600">Category</span>
+          <h3 id="previewModalTitle" class="text-lg font-semibold text-ink-900 truncate">Project Title</h3>
+        </div>
+        <button id="closePreviewModal" type="button" aria-label="Close Preview" class="w-9 h-9 rounded-full bg-blush-50 text-ink-700 hover:bg-blush-100 flex items-center justify-center transition-colors shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-5 flex-1">
+        <div id="previewMediaContainer" class="w-full rounded-2xl overflow-hidden bg-white border border-blush-100 min-h-[260px] flex items-center justify-center">
+        </div>
+        <div class="space-y-2">
+          <p id="previewModalDesc" class="text-sm text-ink-700 leading-relaxed"></p>
+          <div id="previewModalTags" class="flex flex-wrap gap-2 pt-2"></div>
+        </div>
+      </div>
+
+      <div class="px-6 py-4 bg-white border-t border-blush-100 flex flex-wrap items-center justify-between gap-3">
+        <button id="previewReplaceMediaBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold bg-butter-200 text-berry-900 hover:bg-butter-300 transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+          <span>Ganti / Lampirkan Foto atau PDF</span>
+        </button>
+        <a id="previewDownloadLink" href="#" download class="hidden inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold bg-berry-900 text-butter-200 hover:bg-berry-700 transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+          <span>Download File</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 2: ADD NEW PROJECT CARD (WITH PHOTO / PDF UPLOAD)
+  ========================================================== -->
+  <div id="addProjectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-berry-900/55 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="addProjectTitle">
+    <div class="bg-canvas w-full max-w-lg rounded-3xl border border-blush-200 shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 bg-white border-b border-blush-100 flex items-center justify-between">
+        <h3 id="addProjectTitle" class="text-lg font-semibold text-ink-900">Tambah Kartu Proyek / Dokumen</h3>
+        <button id="closeAddProjectModal" type="button" aria-label="Close Modal" class="w-8 h-8 rounded-full bg-blush-50 text-ink-700 hover:bg-blush-100 flex items-center justify-center">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="addProjectForm" class="p-6 space-y-4">
+        <div>
+          <label for="newProjTitle" class="block text-xs font-semibold text-ink-700 mb-1">Judul Proyek / Dokumen</label>
+          <input id="newProjTitle" type="text" required placeholder="Contoh: Berita Acara UAT Superapps / Desain UI" class="w-full px-4 py-2.5 rounded-xl bg-white border border-blush-200 text-sm focus:outline-none focus:ring-2 focus:ring-blush-300" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="newProjCategory" class="block text-xs font-semibold text-ink-700 mb-1">Kategori</label>
+            <select id="newProjCategory" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-blush-200 text-sm focus:outline-none focus:ring-2 focus:ring-blush-300">
+              <option value="governance">IT Governance &amp; Ops</option>
+              <option value="uiux">UI/UX &amp; Digital</option>
+              <option value="academic">Academic &amp; Editorial</option>
+            </select>
+          </div>
+          <div>
+            <label for="newProjYear" class="block text-xs font-semibold text-ink-700 mb-1">Tahun</label>
+            <input id="newProjYear" type="text" value="2026" placeholder="2026" class="w-full px-4 py-2.5 rounded-xl bg-white border border-blush-200 text-sm focus:outline-none focus:ring-2 focus:ring-blush-300" />
+          </div>
+        </div>
+
+        <div>
+          <label for="newProjDesc" class="block text-xs font-semibold text-ink-700 mb-1">Deskripsi Singkat</label>
+          <textarea id="newProjDesc" rows="3" required placeholder="Jelaskan peran, hasil, atau cakupan dokumen/proyek..." class="w-full px-4 py-2.5 rounded-xl bg-white border border-blush-200 text-sm focus:outline-none focus:ring-2 focus:ring-blush-300 resize-none"></textarea>
+        </div>
+
+        <div>
+          <label for="newProjTags" class="block text-xs font-semibold text-ink-700 mb-1">Tags (pisahkan dengan koma)</label>
+          <input id="newProjTags" type="text" placeholder="SOP, Figma, IT Mining Workflow" class="w-full px-4 py-2.5 rounded-xl bg-white border border-blush-200 text-sm focus:outline-none focus:ring-2 focus:ring-blush-300" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-ink-700 mb-1">Lampirkan Gambar atau PDF (Opsional)</label>
+          <label for="newProjFile" class="flex flex-col items-center justify-center w-full p-4 rounded-2xl border-2 border-dashed border-blush-200 bg-blush-50/40 hover:bg-blush-50 cursor-pointer transition-colors text-center">
+            <svg class="w-6 h-6 text-berry-500 mb-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+            <span id="newProjFileLabel" class="text-xs font-medium text-ink-700">Klik untuk pilih Gambar (JPG/PNG) atau PDF</span>
+            <input id="newProjFile" type="file" accept="image/*,application/pdf" class="hidden" />
+          </label>
+        </div>
+
+        <div class="pt-2 flex justify-end gap-2.5">
+          <button type="button" id="cancelAddProject" class="px-4 py-2.5 rounded-full text-xs font-semibold bg-white border border-blush-200 text-ink-700 hover:bg-blush-50">Batal</button>
+          <button type="submit" class="px-5 py-2.5 rounded-full text-xs font-bold bg-berry-900 text-butter-200 hover:bg-berry-700 shadow-sm">Simpan Proyek</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST NOTIFICATION CONTAINER (No alert/confirm)
+  ========================================================== -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- =========================================================
+       JAVASCRIPT LOGIC (3D Parallax, Portrait Crop, Gallery, Modals)
+  ========================================================== -->
+  <script>
+    /**
+     * Application State: Pre-populated with Rebeka's real CV projects.
+     * Supports attaching local Image or PDF files dynamically via Object URLs.
+     */
+    const projectItems = [
+      {
+        id: 'proj-1',
+        title: 'IT Governance & 8 SOP Framework (HO & Site)',
+        category: 'governance',
+        categoryLabel: 'IT Governance & Ops',
+        year: '2025–2026',
+        description: 'Perumusan dan penerbitan 8 Standar Operasional Prosedur (SOP) serta Job Description untuk tiga divisi IT Head Office (Support & Network, Dev, Marcomm) dan operasional IT Site di PT Gunung Samudera Internasional.',
+        tags: ['8 IT SOPs', 'Governance', 'HO & Site'],
+        accent: 'pink',
+        mediaType: null,
+        mediaUrl: null,
+        mediaName: null
+      },
+      {
+        id: 'proj-2',
+        title: 'Corporate Superapps UI/UX Review & UAT Handover',
+        category: 'uiux',
+        categoryLabel: 'UI/UX & Digital',
+        year: '2025–2026',
+        description: 'Evaluasi serta revisi desain antarmuka (UI/UX) aplikasi Superapps perusahaan guna mengoptimalkan navigasi fitur, disertai penyusunan skenario UAT, berita acara, dan dokumen handover untuk Superapps, Website, dan Odoo.',
+        tags: ['UI/UX Review', 'UAT', 'Superapps', 'Odoo'],
+        accent: 'yellow',
+        mediaType: null,
+        mediaUrl: null,
+        mediaName: null
+      },
+      {
+        id: 'proj-3',
+        title: 'Program Digitalisasi & IT Mining Workflow',
+        category: 'governance',
+        categoryLabel: 'IT Governance & Ops',
+        year: '2025–2026',
+        description: 'Kolaborasi bersama Tim Development IT, HSEQ, dan Manajemen HO–Site dalam digitalisasi dokumen operasional (target Des 2026), penyusunan dokumen IBPR Site, dan pelaporan TSP untuk alur kerja IT pertambangan.',
+        tags: ['IT Mining Workflow', 'IBPR', 'Digitalization'],
+        accent: 'pink',
+        mediaType: null,
+        mediaUrl: null,
+        mediaName: null
+      },
+      {
+        id: 'proj-4',
+        title: 'Psikomorfosa Mobile App UI Design',
+        category: 'uiux',
+        categoryLabel: 'UI/UX & Digital',
+        year: '2022',
+        description: 'Analisis kebutuhan pengguna bersama stakeholders dan perancangan antarmuka (UI) aplikasi mobile layanan psikologi Psikomorfosa Makassar dengan konsistensi visual dan prinsip UX modern.',
+        tags: ['Figma', 'Mobile UI', 'Stakeholder Analysis'],
+        accent: 'yellow',
+        mediaType: null,
+        mediaUrl: null,
+        mediaName: null
+      },
+      {
+        id: 'proj-5',
+        title: 'Aplikasi Android Pendamping Penyintas Kekerasan Seksual',
+        category: 'academic',
+        categoryLabel: 'Academic & Editorial',
+        year: '2022',
+        description: 'Proyek Akhir D4 Teknik Multimedia & Jaringan PNUP (IPK 3.71 — Lulusan Terbaik): Rancang bangun aplikasi edukasi dan pendampingan penyintas kekerasan seksual berbasis Android.',
+        tags: ['Android', 'Proyek Akhir PNUP', 'Social Impact'],
+        accent: 'pink',
+        mediaType: null,
+        mediaUrl: null,
+        mediaName: null
+      },
+      {
+        id: 'proj-6',
+        title: 'SolaGratia E-Magazine & Codebase Documentation',
+        category: 'academic',
+        categoryLabel: 'Academic & Editorial',
+        year: '2021–2026',
+        description: 'Kurasi visual dan tata letak editorial dwibulanan SolaGratia E-Magazine (PKKPN-UP) serta penyusunan dokumentasi teknis kodingan & panduan pengembang untuk platform website resmi GSI.',
+        tags: ['Editorial Layout', 'Tech Docs', 'Multimedia'],
+        accent: 'yellow',
+        mediaType: null,
+        mediaUrl: null,
+        mediaName: null
+      }
+    ];
+
+    let activeFilter = 'all';
+    let targetCardIdForUpload = null;
+    let activePreviewId = null;
+    let currentPortraitObjectUrl = null;
+
+    // DOM References
+    const projectsGrid = document.getElementById('projectsGrid');
+    const cardFileInput = document.getElementById('cardFileInput');
+    const previewModal = document.getElementById('previewModal');
+    const addProjectModal = document.getElementById('addProjectModal');
+    const toastContainer = document.getElementById('toastContainer');
+
+    /**
+     * Non-blocking toast notification helper.
+     */
+    function showToast(message, tone = 'pink') {
+      const toast = document.createElement('div');
+      const toneClass = tone === 'yellow'
+        ? 'bg-butter-100 border-butter-300 text-berry-900'
+        : 'bg-white border-blush-200 text-berry-900';
+
+      toast.className = `pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-2xl border shadow-soft text-xs sm:text-sm font-medium transform translate-y-3 opacity-0 transition-all duration-300 ${toneClass}`;
+      toast.innerHTML = `
+        <span class="w-2 h-2 rounded-full ${tone === 'yellow' ? 'bg-butter-400' : 'bg-berry-500'} shrink-0"></span>
+        <span>${escapeHtml(message)}</span>
+      `;
+      toastContainer.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-3', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    /**
+     * Escapes HTML strings for safe dynamic rendering.
+     */
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    /**
+     * Maps category key to display label.
+     */
+    function getCategoryLabel(key) {
+      const map = {
+        governance: 'IT Governance & Ops',
+        uiux: 'UI/UX & Digital',
+        academic: 'Academic & Editorial'
+      };
+      return map[key] || 'Portfolio';
+    }
+
+    /**
+     * Safe clipboard copy compatible with sandboxed iframes (execCommand fallback).
+     */
+    function copyTextSafely(text) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        const copied = document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        return copied;
+      } catch (err) {
+        console.error('Copy failed:', err);
+        return false;
+      }
+    }
+
+    /**
+     * Renders visual thumbnail area of a project card.
+     */
+    function renderCardMediaArea(item) {
+      if (item.mediaType === 'image' && item.mediaUrl) {
+        return `
+          <div class="relative h-44 w-full overflow-hidden bg-blush-50 group-hover:opacity-95 transition-opacity">
+            <img src="${item.mediaUrl}" alt="${escapeHtml(item.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-bold bg-white/90 backdrop-blur text-berry-900 shadow-sm">
+              IMG Attached
+            </span>
+          </div>
+        `;
+      }
+
+      if (item.mediaType === 'pdf' && item.mediaUrl) {
+        return `
+          <div class="relative h-44 w-full bg-gradient-to-br from-blush-100/90 via-white to-butter-100/90 flex flex-col items-center justify-center p-5 text-center border-b border-blush-100">
+            <div class="w-12 h-12 rounded-2xl bg-white border border-blush-200 shadow-sm flex items-center justify-center text-berry-600 mb-2.5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-berry-900 text-butter-200 mb-1">PDF Document</span>
+            <p class="text-xs font-medium text-ink-700 truncate max-w-[90%]">${escapeHtml(item.mediaName || 'Document.pdf')}</p>
+          </div>
+        `;
+      }
+
+      const bgGradient = item.accent === 'yellow'
+        ? 'from-butter-100 via-butter-50 to-white'
+        : 'from-blush-100 via-blush-50 to-white';
+      const iconColor = item.accent === 'yellow' ? 'text-butter-600 border-butter-300' : 'text-berry-500 border-blush-200';
+
+      return `
+        <div class="relative h-44 w-full bg-gradient-to-br ${bgGradient} flex flex-col items-center justify-center p-5 text-center border-b border-blush-100/70">
+          <div class="w-11 h-11 rounded-2xl bg-white/90 border ${iconColor} shadow-sm flex items-center justify-center mb-2.5 group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <p class="text-xs font-bold text-ink-900">Ready for Photo / PDF</p>
+          <p class="text-[11px] text-ink-500 mt-0.5">Klik "Attach" untuk melampirkan bukti karya</p>
+        </div>
+      `;
+    }
+
+    /**
+     * Renders filtered project cards into the grid.
+     */
+    function renderProjects() {
+      const filtered = activeFilter === 'all'
+        ? projectItems
+        : projectItems.filter(p => p.category === activeFilter);
+
+      projectsGrid.innerHTML = filtered.map(item => {
+        const badgeStyle = item.accent === 'yellow'
+          ? 'bg-butter-200/75 text-berry-900'
+          : 'bg-blush-100 text-berry-700';
+
+        const tagsHtml = item.tags.map(t =>
+          `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-canvas border border-blush-200/80 text-ink-700">${escapeHtml(t)}</span>`
+        ).join('');
+
+        return `
+          <article class="group bg-white rounded-[1.85rem] border border-blush-200/70 shadow-card hover:shadow-soft hover:-translate-y-1.5 transition-all duration-300 overflow-hidden flex flex-col">
+            <div class="cursor-pointer" data-action="preview" data-id="${item.id}">
+              ${renderCardMediaArea(item)}
+            </div>
+
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${badgeStyle}">
+                    ${escapeHtml(item.categoryLabel)}
+                  </span>
+                  <span class="text-[11px] font-medium text-ink-500">${escapeHtml(item.year)}</span>
+                </div>
+
+                <h3 class="text-base font-semibold text-ink-900 group-hover:text-berry-600 transition-colors leading-snug mb-2">
+                  ${escapeHtml(item.title)}
+                </h3>
+                <p class="text-xs sm:text-sm text-ink-500 leading-relaxed mb-4">
+                  ${escapeHtml(item.description)}
+                </p>
+              </div>
+
+              <div>
+                <div class="flex flex-wrap gap-1.5 mb-5">
+                  ${tagsHtml}
+                </div>
+
+                <div class="pt-3.5 border-t border-blush-100 flex items-center justify-between gap-2">
+                  <button type="button" data-action="upload" data-id="${item.id}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-butter-100 text-berry-900 border border-butter-300 hover:bg-butter-200 transition-colors">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/></svg>
+                    <span>${item.mediaUrl ? 'Ganti File' : 'Attach Photo/PDF'}</span>
+                  </button>
+
+                  <button type="button" data-action="preview" data-id="${item.id}" class="inline-flex items-center gap-1 text-xs font-bold text-berry-600 hover:text-berry-800 transition-colors">
+                    <span>Preview</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    /**
+     * Attaches a user-selected Image or PDF to an existing project card.
+     */
+    function attachFileToProject(projectId, file) {
+      try {
+        if (!file) return;
+        const project = projectItems.find(p => p.id === projectId);
+        if (!project) return;
+
+        const isImage = file.type.startsWith('image/');
+        const isPdf = file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
+
+        if (!isImage && !isPdf) {
+          showToast('Format tidak didukung. Harap pilih file Gambar (JPG/PNG) atau PDF.', 'yellow');
+          return;
+        }
+
+        if (project.mediaUrl) {
+          URL.revokeObjectURL(project.mediaUrl);
+        }
+
+        project.mediaType = isImage ? 'image' : 'pdf';
+        project.mediaUrl = URL.createObjectURL(file);
+        project.mediaName = file.name;
+
+        renderProjects();
+        showToast(`Berhasil melampirkan ${isImage ? 'gambar' : 'PDF'}: ${file.name}`);
+
+        if (activePreviewId === projectId && !previewModal.classList.contains('hidden')) {
+          openPreviewModal(projectId);
+        }
+      } catch (err) {
+        console.error('Error attaching file:', err);
+        showToast('Terjadi kesalahan saat memuat file.', 'yellow');
+      }
+    }
+
+    /**
+     * Opens the Preview Modal for a project card.
+     */
+    function openPreviewModal(projectId) {
+      const project = projectItems.find(p => p.id === projectId);
+      if (!project) return;
+
+      activePreviewId = projectId;
+      document.getElementById('previewModalCategory').textContent = `${project.categoryLabel} • ${project.year}`;
+      document.getElementById('previewModalTitle').textContent = project.title;
+      document.getElementById('previewModalDesc').textContent = project.description;
+
+      const tagsEl = document.getElementById('previewModalTags');
+      tagsEl.innerHTML = project.tags.map(t =>
+        `<span class="px-3 py-1 rounded-full text-xs font-semibold bg-blush-50 text-berry-700 border border-blush-200">${escapeHtml(t)}</span>`
+      ).join('');
+
+      const mediaContainer = document.getElementById('previewMediaContainer');
+      const downloadLink = document.getElementById('previewDownloadLink');
+
+      if (project.mediaType === 'image' && project.mediaUrl) {
+        mediaContainer.innerHTML = `
+          <img src="${project.mediaUrl}" alt="${escapeHtml(project.title)}" class="max-h-[55vh] w-auto object-contain rounded-xl" />
+        `;
+        downloadLink.href = project.mediaUrl;
+        downloadLink.download = project.mediaName || 'portfolio-image.png';
+        downloadLink.classList.remove('hidden');
+      } else if (project.mediaType === 'pdf' && project.mediaUrl) {
+        mediaContainer.innerHTML = `
+          <iframe src="${project.mediaUrl}" title="${escapeHtml(project.title)}" class="w-full h-[55vh] rounded-xl border-0"></iframe>
+        `;
+        downloadLink.href = project.mediaUrl;
+        downloadLink.download = project.mediaName || 'portfolio-document.pdf';
+        downloadLink.classList.remove('hidden');
+      } else {
+        mediaContainer.innerHTML = `
+          <div class="p-10 text-center space-y-3">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-blush-50 border border-blush-200 flex items-center justify-center text-berry-500">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+            </div>
+            <p class="text-sm font-semibold text-ink-900">Belum ada Foto atau PDF terlampir</p>
+            <p class="text-xs text-ink-500 max-w-sm mx-auto">Klik tombol <strong>"Ganti / Lampirkan Foto atau PDF"</strong> di bawah untuk menambahkan tampilan antarmuka, sertifikat, atau dokumen PDF untuk proyek ini.</p>
+          </div>
+        `;
+        downloadLink.classList.add('hidden');
+      }
+
+      previewModal.classList.remove('hidden');
+      previewModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePreviewModal() {
+      previewModal.classList.add('hidden');
+      previewModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function openAddProjectModal() {
+      addProjectModal.classList.remove('hidden');
+      addProjectModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeAddProjectModal() {
+      addProjectModal.classList.add('hidden');
+      addProjectModal.classList.remove('flex');
+      document.body.style.overflow = '';
+      document.getElementById('addProjectForm').reset();
+      document.getElementById('newProjFileLabel').textContent = 'Klik untuk pilih Gambar (JPG/PNG) atau PDF';
+    }
+
+    /* =========================================================
+       INITIALIZATION & INTERACTIVE 3D ENGINE
+    ========================================================== */
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+      renderProjects();
+
+      // ---------------------------------------------------------
+      // 1. ADAPTIVE NAVBAR (Striped Hero -> Frosted Cream on Scroll)
+      // ---------------------------------------------------------
+      const header = document.getElementById('mainHeader');
+      const navBrandTitle = document.getElementById('navBrandTitle');
+      const navBrandSub = document.getElementById('navBrandSub');
+      const navPill = document.getElementById('navPill');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const navCta = document.getElementById('navCta');
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+
+      function updateNavbarTheme() {
+        const heroEl = document.getElementById('home');
+        const threshold = heroEl ? heroEl.offsetHeight - 95 : 480;
+        const scrolled = window.scrollY > threshold;
+
+        if (scrolled) {
+          header.classList.remove('nav-on-hero');
+          header.classList.add('nav-scrolled');
+          navBrandTitle.classList.replace('text-white', 'text-ink-900');
+          navBrandSub.classList.replace('text-blush-100', 'text-ink-500');
+          navPill.className = 'hidden md:flex items-center gap-1 bg-white/90 border border-blush-200 rounded-full p-1.5 shadow-sm transition-all';
+          navLinks.forEach(a => {
+            a.className = 'nav-link px-4 py-1.5 text-sm font-medium text-ink-700 hover:text-berry-600 hover:bg-blush-50 rounded-full transition-colors';
+          });
+          navCta.className = 'inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold bg-berry-900 text-butter-200 hover:bg-berry-700 transition-all shadow-sm hover:-translate-y-0.5';
+          mobileMenuBtn.className = 'md:hidden w-10 h-10 rounded-xl bg-white border border-blush-200 flex items-center justify-center text-ink-900 shadow-sm transition-colors';
+        } else {
+          header.classList.add('nav-on-hero');
+          header.classList.remove('nav-scrolled');
+          navBrandTitle.classList.replace('text-ink-900', 'text-white');
+          navBrandSub.classList.replace('text-ink-500', 'text-blush-100');
+          navPill.className = 'hidden md:flex items-center gap-1 bg-white/15 border border-white/25 rounded-full p-1.5 backdrop-blur-md transition-all';
+          navLinks.forEach(a => {
+            a.className = 'nav-link px-4 py-1.5 text-sm font-medium text-white hover:text-butter-200 rounded-full transition-colors';
+          });
+          navCta.className = 'inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold bg-butter-200 text-berry-900 hover:bg-butter-300 transition-all shadow-sm hover:-translate-y-0.5';
+          mobileMenuBtn.className = 'md:hidden w-10 h-10 rounded-xl bg-white/20 border border-white/30 flex items-center justify-center text-white backdrop-blur-md transition-colors';
+        }
+      }
+
+      window.addEventListener('scroll', updateNavbarTheme, { passive: true });
+      updateNavbarTheme();
+
+      // ---------------------------------------------------------
+      // 2. INTERACTIVE 3D HERO PARALLAX & CURSOR SPOTLIGHT
+      // ---------------------------------------------------------
+      const heroSection = document.getElementById('home');
+      const heroSpotlight = document.getElementById('heroSpotlight');
+      const portrait3dScene = document.getElementById('portrait3dScene');
+
+      heroSection.addEventListener('mousemove', (e) => {
+        const rect = heroSection.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        // Update radial butter spotlight over stripes
+        heroSpotlight.style.setProperty('--mouse-x', `${x}px`);
+        heroSpotlight.style.setProperty('--mouse-y', `${y}px`);
+
+        // Compute normalized tilt (-1 to 1)
+        const nx = (x / rect.width - 0.5) * 2;
+        const ny = (y / rect.height - 0.5) * 2;
+
+        // Smooth 3D tilt on half-body portrait & offset butter backplate
+        const rotY = nx * 10;
+        const rotX = -ny * 7;
+        portrait3dScene.style.transform = `rotateY(${rotY.toFixed(2)}deg) rotateX(${rotX.toFixed(2)}deg)`;
+      });
+
+      heroSection.addEventListener('mouseleave', () => {
+        portrait3dScene.style.transform = 'rotateY(0deg) rotateX(0deg)';
+      });
+
+      // ---------------------------------------------------------
+      // 3. HALF-BODY PORTRAIT LOADER, FALLBACK & CROP CONTROLLER
+      // ---------------------------------------------------------
+      const heroPortraitImg = document.getElementById('heroPortraitImg');
+      const heroPortraitFallback = document.getElementById('heroPortraitFallback');
+      const heroPhotoInput = document.getElementById('heroPhotoInput');
+      const openPortraitUploadBtn = document.getElementById('openPortraitUploadBtn');
+      const fallbackUploadTrigger = document.getElementById('fallbackUploadTrigger');
+      const toggleCropPanelBtn = document.getElementById('toggleCropPanelBtn');
+      const closeCropPanelBtn = document.getElementById('closeCropPanelBtn');
+      const cropControlPanel = document.getElementById('cropControlPanel');
+      const cropZoomRange = document.getElementById('cropZoomRange');
+      const cropPosYRange = document.getElementById('cropPosYRange');
+      const zoomValLabel = document.getElementById('zoomValLabel');
+      const posYValLabel = document.getElementById('posYValLabel');
+
+      // Show sleek interactive fallback if local WhatsApp filename isn't present in browser sandbox
+      heroPortraitImg.addEventListener('error', () => {
+        heroPortraitImg.classList.add('hidden');
+        heroPortraitFallback.classList.remove('hidden');
+        heroPortraitFallback.classList.add('flex');
+      });
+
+      heroPortraitImg.addEventListener('load', () => {
+        heroPortraitImg.classList.remove('hidden');
+        heroPortraitFallback.classList.add('hidden');
+        heroPortraitFallback.classList.remove('flex');
+      });
+
+      function applyHalfBodyCrop() {
+        const zoom = parseFloat(cropZoomRange.value);
+        const posY = parseInt(cropPosYRange.value, 10);
+        zoomValLabel.textContent = `${zoom.toFixed(2)}x`;
+        posYValLabel.textContent = `${posY}%`;
+        heroPortraitImg.style.objectPosition = `53% ${posY}%`;
+        heroPortraitImg.style.transformOrigin = `53% ${posY}%`;
+        heroPortraitImg.style.transform = `scale(${zoom})`;
+      }
+
+      cropZoomRange.addEventListener('input', applyHalfBodyCrop);
+      cropPosYRange.addEventListener('input', applyHalfBodyCrop);
+
+      openPortraitUploadBtn.addEventListener('click', () => {
+        heroPhotoInput.value = '';
+        heroPhotoInput.click();
+      });
+
+      fallbackUploadTrigger.addEventListener('click', () => {
+        heroPhotoInput.value = '';
+        heroPhotoInput.click();
+      });
+
+      toggleCropPanelBtn.addEventListener('click', () => {
+        cropControlPanel.classList.toggle('hidden');
+      });
+
+      closeCropPanelBtn.addEventListener('click', () => {
+        cropControlPanel.classList.add('hidden');
+      });
+
+      heroPhotoInput.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) {
+          showToast('Pilih file gambar (JPG/PNG) untuk foto profil 3D.', 'yellow');
+          return;
+        }
+        if (currentPortraitObjectUrl) {
+          URL.revokeObjectURL(currentPortraitObjectUrl);
+        }
+        currentPortraitObjectUrl = URL.createObjectURL(file);
+        heroPortraitImg.src = currentPortraitObjectUrl;
+        applyHalfBodyCrop();
+        showToast('Foto half-body 3D berhasil dipasang! Gunakan tombol "Crop" bila ingin menyempurnakan posisi.');
+      });
+
+      // ---------------------------------------------------------
+      // 4. MOBILE MENU TOGGLE
+      // ---------------------------------------------------------
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuIconOpen = document.getElementById('menuIconOpen');
+      const menuIconClose = document.getElementById('menuIconClose');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        menuIconOpen.classList.toggle('hidden', !isHidden);
+        menuIconClose.classList.toggle('hidden', isHidden);
+      });
+
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          menuIconOpen.classList.remove('hidden');
+          menuIconClose.classList.add('hidden');
+        });
+      });
+
+      // ---------------------------------------------------------
+      // 5. PROJECT FILTERS & CARD INTERACTIONS
+      // ---------------------------------------------------------
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.dataset.filter;
+          document.querySelectorAll('.filter-btn').forEach(b => {
+            b.classList.remove('bg-berry-900', 'text-butter-200', 'shadow-sm', 'font-semibold');
+            b.classList.add('bg-white', 'border', 'border-blush-200', 'text-ink-700', 'font-medium');
+          });
+          btn.classList.remove('bg-white', 'border', 'border-blush-200', 'text-ink-700', 'font-medium');
+          btn.classList.add('bg-berry-900', 'text-butter-200', 'shadow-sm', 'font-semibold');
+          renderProjects();
+        });
+      });
+
+      projectsGrid.addEventListener('click', (e) => {
+        const actionEl = e.target.closest('[data-action]');
+        if (!actionEl) return;
+
+        const action = actionEl.dataset.action;
+        const id = actionEl.dataset.id;
+
+        if (action === 'upload') {
+          targetCardIdForUpload = id;
+          cardFileInput.value = '';
+          cardFileInput.click();
+        } else if (action === 'preview') {
+          openPreviewModal(id);
+        }
+      });
+
+      cardFileInput.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (file && targetCardIdForUpload) {
+          attachFileToProject(targetCardIdForUpload, file);
+        }
+      });
+
+      // Preview Modal Controls
+      document.getElementById('closePreviewModal').addEventListener('click', closePreviewModal);
+      previewModal.addEventListener('click', (e) => {
+        if (e.target === previewModal) closePreviewModal();
+      });
+      document.getElementById('previewReplaceMediaBtn').addEventListener('click', () => {
+        if (activePreviewId) {
+          targetCardIdForUpload = activePreviewId;
+          cardFileInput.value = '';
+          cardFileInput.click();
+        }
+      });
+
+      // Add Project Modal Controls
+      document.getElementById('openAddProjectBtn').addEventListener('click', openAddProjectModal);
+      document.getElementById('closeAddProjectModal').addEventListener('click', closeAddProjectModal);
+      document.getElementById('cancelAddProject').addEventListener('click', closeAddProjectModal);
+      addProjectModal.addEventListener('click', (e) => {
+        if (e.target === addProjectModal) closeAddProjectModal();
+      });
+
+      const newProjFileInput = document.getElementById('newProjFile');
+      newProjFileInput.addEventListener('change', () => {
+        const file = newProjFileInput.files[0];
+        document.getElementById('newProjFileLabel').textContent = file
+          ? `Terpilih: ${file.name}`
+          : 'Klik untuk pilih Gambar (JPG/PNG) atau PDF';
+      });
+
+      document.getElementById('addProjectForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        try {
+          const title = document.getElementById('newProjTitle').value.trim();
+          const category = document.getElementById('newProjCategory').value;
+          const year = document.getElementById('newProjYear').value.trim() || '2026';
+          const description = document.getElementById('newProjDesc').value.trim();
+          const tagsRaw = document.getElementById('newProjTags').value.trim();
+          const tags = tagsRaw
+            ? tagsRaw.split(',').map(t => t.trim()).filter(Boolean)
+            : ['Portfolio'];
+
+          const file = newProjFileInput.files[0];
+          let mediaType = null;
+          let mediaUrl = null;
+          let mediaName = null;
+
+          if (file) {
+            const isImage = file.type.startsWith('image/');
+            const isPdf = file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
+            if (isImage || isPdf) {
+              mediaType = isImage ? 'image' : 'pdf';
+              mediaUrl = URL.createObjectURL(file);
+              mediaName = file.name;
+            }
+          }
+
+          const newItem = {
+            id: 'proj-' + Date.now(),
+            title,
+            category,
+            categoryLabel: getCategoryLabel(category),
+            year,
+            description,
+            tags,
+            accent: projectItems.length % 2 === 0 ? 'pink' : 'yellow',
+            mediaType,
+            mediaUrl,
+            mediaName
+          };
+
+          projectItems.unshift(newItem);
+          renderProjects();
+          closeAddProjectModal();
+          showToast('Proyek baru berhasil ditambahkan ke galeri!');
+        } catch (err) {
+          console.error('Error adding project:', err);
+          showToast('Gagal menambahkan proyek. Silakan coba lagi.', 'yellow');
+        }
+      });
+
+      // ---------------------------------------------------------
+      // 6. MINIMALIST CONTACT ICON ACTIONS & FORM
+      // ---------------------------------------------------------
+      document.getElementById('copyEmailBtn').addEventListener('click', () => {
+        const email = 'frederikarebeka.s@gmail.com';
+        if (copyTextSafely(email)) {
+          showToast('Email disalin: ' + email);
+        } else {
+          showToast('Email: ' + email, 'yellow');
+        }
+      });
+
+      document.getElementById('locationInfoBtn').addEventListener('click', () => {
+        showToast('Lokasi: Makassar, Sulawesi Selatan, Indonesia', 'yellow');
+      });
+
+      document.getElementById('contactForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('senderName').value.trim();
+        const email = document.getElementById('senderEmail').value.trim();
+        const subject = document.getElementById('senderSubject').value.trim();
+        const message = document.getElementById('senderMessage').value.trim();
+
+        const mailtoBody = encodeURIComponent(`Halo Rebeka,\n\nNama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`);
+        const mailtoUrl = `mailto:frederikarebeka.s@gmail.com?subject=${encodeURIComponent(subject)}&body=${mailtoBody}`;
+
+        showToast(`Terima kasih, ${name}! Pesan Anda siap dikirim.`);
+        window.location.href = mailtoUrl;
+        e.target.reset();
+      });
+
+      // Close Modals via Escape Key
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closePreviewModal();
+          closeAddProjectModal();
+          cropControlPanel.classList.add('hidden');
+        }
+      });
+
+      // Smooth Scroll Reveal
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
